@@ -1,8 +1,6 @@
 # Levtech Extractor
 
-レバテック (`platform.levtech.jp` / `freelance.levtech.jp`) の **案件詳細ページ** から本文を Markdown 化してクリップボードへコピーする Chrome 拡張です。
-
-> API キー不要。拡張内では AI を呼びません。抽出した Markdown を Claude (Desktop / Web) に貼り付けて「自分に合う案件か」「アピール文をどう書くか」を相談する運用です。
+レバテック (`platform.levtech.jp` / `freelance.levtech.jp`) の **案件詳細ページ** から本文を Markdown 化してクリップボードへコピーするだけの Chrome 拡張です。
 
 ## インストール (開発モード)
 
