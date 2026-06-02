@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>Levtech Extractor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Levtech Extractor</h1>
+    </header>
+
+    <section class="actions">
+      <button id="extract-btn" type="button">このページを Markdown でコピー</button>
+      <span id="status"></span>
+    </section>
+
+    <p class="hint">
+      <strong>使い方:</strong> レバテックの案件詳細ページを開いてこのボタンを押す → Markdown がクリップボードへ → Claude に貼って相談。<br />
+      リスト上で押すと「タイトル一覧」だけが取れる（詳細は各案件を開いてから）。
+    </p>
+
+    <section class="result" id="result-section" hidden>
+      <div class="result-meta">
+        <span id="result-mode"></span>
+        <button id="copy-again" type="button">もう一度コピー</button>
+      </div>
+      <pre id="result-view"></pre>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

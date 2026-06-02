@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Levtech Extractor",
+  "version": "0.6.0",
+  "description": "レバテックの案件詳細ページから本文を Markdown 化してクリップボードへコピー（APIキー不要、1 案件ずつ）",
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": [
+    "https://platform.levtech.jp/*",
+    "https://freelance.levtech.jp/*"
+  ],
+  "action": {
+    "default_title": "Levtech Extractor",
+    "default_popup": "src/popup.html"
+  }
+}
